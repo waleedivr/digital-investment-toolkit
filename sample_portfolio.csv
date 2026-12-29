@@ -1,0 +1,7 @@
+asset,type,units,cost_per_unit,current_price_per_unit
+example.com,domain,1,42000,68000
+app.mysaas.io,app,1,95000,130000
+@arabic_tech,account,1,18000,14500
+newsletter.weekly,project,1,26000,41000
+courses.academy,project,1,55000,72000
+brand.eg,domain,1,12000,9500
